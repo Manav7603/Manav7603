@@ -8,6 +8,9 @@ An enthusiast learner with a passion for coding
 # 💫 About Me:
 🎓 I'm a Computer Science and Engineering graduate <br>💻 My core skills include C++, C, Go, Python, TypeScript, React, Node.js, Java, AI/ML<br>🏆 I'm an avid competitive programmer and a Knight on LeetCode (Top 4%)<br>🏐 Outside of coding, I'm a passionate volleyball player.
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1800&pause=600&color=58A6FF&multiline=true&repeat=true&width=520&height=170&lines=%24+whoami;manav+%E2%80%94+software+%2B+AI+engineer;%24+cat+interests.txt;LLMs+%C2%B7+RAG+%C2%B7+agents+%C2%B7+backend+%C2%B7+fullstack+%C2%B7+data;%24+leetcode+--rank;Knight+%C2%B7+top+4%25" alt="terminal intro" />
+</div>
 
 ### 🌐 Let's Connect!
 <div align="center">
