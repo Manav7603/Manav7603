@@ -1,5 +1,9 @@
 <div align="center">
-  
+
+  <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Manav%20Pandya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%20AI%20Engineer%20%7C%20Database%20&descAlignY=58&descSize=18" width="100%" />
+</div>
+
 # Hii there, I am Manav👋
 An enthusiast learner with a passion for coding
 
