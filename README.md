@@ -41,3 +41,13 @@ An enthusiast learner with a passion for coding
 ---
 [![](https://visitcount.itsvg.in/api?id=Manav7603&icon=0&color=0)](https://visitcount.itsvg.in)
 
+
+### 🔥 GitHub Streak
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Manav7603&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer&animation=twinkling" width="100%" />
+</div>
+
